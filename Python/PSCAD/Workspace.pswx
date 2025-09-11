@@ -1,0 +1,12 @@
+<workspace name="Workspace" version="5.0.2" crc="3442797">
+  <projects />
+  <simulations />
+  <pmr />
+  <messagegrid expanded="">
+    <column name="Icon" />
+    <column name="Id" />
+    <column name="Component" />
+    <column name="Namespace" />
+    <column name="Description" />
+  </messagegrid>
+</workspace>
